@@ -1,0 +1,251 @@
+[
+  {
+    "slug": "kerman-1",
+    "title": "نیروگاه خورشیدی رفسنجان ۱",
+    "description": "نیروگاه ۱۰ مگاواتی متصل به شبکه در زمین ۲۰ هکتاری با تابش سالانه بالا و قرارداد خرید تضمینی برق.",
+    "province": "کرمان",
+    "city": "رفسنجان",
+    "capacityMw": 10,
+    "investmentRequired": 450000000000,
+    "amountRaised": 382000000000,
+    "minInvest": 10000000,
+    "maxInvest": 5000000000,
+    "durationMonths": 36,
+    "contractReturnPct": 32,
+    "expectedReturnPct": 36,
+    "investorsCount": 1840,
+    "lifecycleStatus": "funding",
+    "daysAgo": 8,
+    "coverImageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=70",
+    "equipment": [
+      "پنل مونوکریستال ۵۵۰ وات",
+      "اینورتر رشته‌ای ۱۰۰ کیلووات",
+      "سازه ثابت گالوانیزه"
+    ],
+    "permits": [
+      "مجوز ساتبا",
+      "موافقت اصولی توانیر",
+      "سند زمین"
+    ],
+    "exitAllowed": true,
+    "exitMinMonths": 6,
+    "exitPenaltyPct": 4,
+    "exitNote": "پس از ۶ ماه با کسر ۴٪ از سود محقق‌شده"
+  },
+  {
+    "slug": "yazd-2",
+    "title": "مزرعه خورشیدی اردکان",
+    "description": "پروژه ۷ مگاواتی در منطقه کویری اردکان؛ تأمین مالی تکمیل و عملیات ساخت آغاز شده است.",
+    "province": "یزد",
+    "city": "اردکان",
+    "capacityMw": 7,
+    "investmentRequired": 300000000000,
+    "amountRaised": 300000000000,
+    "minInvest": 20000000,
+    "maxInvest": 3000000000,
+    "durationMonths": 48,
+    "contractReturnPct": 30,
+    "expectedReturnPct": 34,
+    "investorsCount": 2210,
+    "lifecycleStatus": "construction",
+    "daysAgo": 30,
+    "coverImageUrl": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=70",
+    "equipment": [
+      "پنل دوطرفه ۵۸۰ وات",
+      "اینورتر مرکزی",
+      "ردیاب تک‌محوره"
+    ],
+    "permits": [
+      "مجوز ساتبا",
+      "پروانه احداث"
+    ],
+    "exitAllowed": false,
+    "exitMinMonths": 0,
+    "exitPenaltyPct": 0,
+    "exitNote": "طبق قرارداد، خروج تا پایان دوره ساخت ممکن نیست"
+  },
+  {
+    "slug": "isfahan-3",
+    "title": "سقف خورشیدی شهرک صنعتی مورچه‌خورت",
+    "description": "نصب پنل روی سقف ۱۲ سوله صنعتی و فروش برق به واحدهای تولیدی شهرک.",
+    "province": "اصفهان",
+    "city": "مورچه‌خورت",
+    "capacityMw": 2.5,
+    "investmentRequired": 110000000000,
+    "amountRaised": 61000000000,
+    "minInvest": 5000000,
+    "maxInvest": 1000000000,
+    "durationMonths": 24,
+    "contractReturnPct": 28,
+    "expectedReturnPct": 31,
+    "investorsCount": 640,
+    "lifecycleStatus": "funding",
+    "daysAgo": 3,
+    "coverImageUrl": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=70",
+    "equipment": [
+      "پنل ۵۵۰ وات",
+      "اینورتر ۵۰ کیلووات",
+      "سازه سقفی آلومینیومی"
+    ],
+    "permits": [
+      "قرارداد اجاره سقف",
+      "مجوز شرکت توزیع"
+    ],
+    "exitAllowed": true,
+    "exitMinMonths": 3,
+    "exitPenaltyPct": 6,
+    "exitNote": "پس از ۳ ماه با کسر ۶٪ از سود"
+  },
+  {
+    "slug": "fars-4",
+    "title": "نیروگاه خورشیدی مرودشت",
+    "description": "نیروگاه ۵ مگاواتی نزدیک پست ۶۳ کیلوولت با هزینه اتصال پایین.",
+    "province": "فارس",
+    "city": "مرودشت",
+    "capacityMw": 5,
+    "investmentRequired": 220000000000,
+    "amountRaised": 198000000000,
+    "minInvest": 10000000,
+    "maxInvest": 2000000000,
+    "durationMonths": 36,
+    "contractReturnPct": 31,
+    "expectedReturnPct": 35,
+    "investorsCount": 1320,
+    "lifecycleStatus": "funding",
+    "daysAgo": 12,
+    "coverImageUrl": "https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?auto=format&fit=crop&w=1200&q=70",
+    "equipment": [
+      "پنل مونوکریستال",
+      "اینورتر رشته‌ای",
+      "سازه ثابت"
+    ],
+    "permits": [
+      "مجوز ساتبا",
+      "سند زمین"
+    ],
+    "exitAllowed": true,
+    "exitMinMonths": 12,
+    "exitPenaltyPct": 3,
+    "exitNote": "پس از ۱۲ ماه با کسر ۳٪"
+  },
+  {
+    "slug": "semnan-5",
+    "title": "نیروگاه گرمسار",
+    "description": "نیروگاه در حال بهره‌برداری با تولید پایدار و پرداخت ماهانه سود.",
+    "province": "سمنان",
+    "city": "گرمسار",
+    "capacityMw": 3,
+    "investmentRequired": 130000000000,
+    "amountRaised": 130000000000,
+    "minInvest": 10000000,
+    "maxInvest": 1500000000,
+    "durationMonths": 30,
+    "contractReturnPct": 29,
+    "expectedReturnPct": 33,
+    "investorsCount": 980,
+    "lifecycleStatus": "operating",
+    "daysAgo": 120,
+    "coverImageUrl": "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=1200&q=70",
+    "equipment": [
+      "پنل ۴۵۰ وات",
+      "اینورتر ۶۰ کیلووات"
+    ],
+    "permits": [
+      "پروانه بهره‌برداری"
+    ],
+    "exitAllowed": true,
+    "exitMinMonths": 6,
+    "exitPenaltyPct": 2,
+    "exitNote": "در بازار ثانویه آتی؛ فعلاً با کسر ۲٪"
+  },
+  {
+    "slug": "khorasan-6",
+    "title": "نیروگاه خورشیدی تربت حیدریه",
+    "description": "پروژه جدید ۸ مگاواتی در شرق کشور با زمین تأمین‌شده و مجوزهای اولیه.",
+    "province": "خراسان رضوی",
+    "city": "تربت حیدریه",
+    "capacityMw": 8,
+    "investmentRequired": 360000000000,
+    "amountRaised": 90000000000,
+    "minInvest": 10000000,
+    "maxInvest": 4000000000,
+    "durationMonths": 42,
+    "contractReturnPct": 33,
+    "expectedReturnPct": 37,
+    "investorsCount": 410,
+    "lifecycleStatus": "funding",
+    "daysAgo": 1,
+    "coverImageUrl": "https://images.unsplash.com/photo-1594818379496-da1e345b0ded?auto=format&fit=crop&w=1200&q=70",
+    "equipment": [
+      "پنل دوطرفه",
+      "اینورتر رشته‌ای"
+    ],
+    "permits": [
+      "موافقت اصولی"
+    ],
+    "exitAllowed": true,
+    "exitMinMonths": 9,
+    "exitPenaltyPct": 5,
+    "exitNote": "پس از ۹ ماه با کسر ۵٪"
+  },
+  {
+    "slug": "tehran-7",
+    "title": "نیروگاه سقفی پردیس",
+    "description": "پروژه سقفی پارک فناوری پردیس که دوره قرارداد آن با موفقیت تسویه شد.",
+    "province": "تهران",
+    "city": "پردیس",
+    "capacityMw": 1.2,
+    "investmentRequired": 55000000000,
+    "amountRaised": 55000000000,
+    "minInvest": 5000000,
+    "maxInvest": 500000000,
+    "durationMonths": 24,
+    "contractReturnPct": 27,
+    "expectedReturnPct": 29,
+    "investorsCount": 520,
+    "lifecycleStatus": "completed",
+    "daysAgo": 400,
+    "coverImageUrl": "https://images.unsplash.com/photo-1545208942-e1c9c916524b?auto=format&fit=crop&w=1200&q=70",
+    "equipment": [
+      "پنل ۴۰۰ وات"
+    ],
+    "permits": [
+      "پروانه بهره‌برداری"
+    ],
+    "exitAllowed": false,
+    "exitMinMonths": 0,
+    "exitPenaltyPct": 0,
+    "exitNote": "پروژه تسویه شده است"
+  },
+  {
+    "slug": "bushehr-8",
+    "title": "نیروگاه خورشیدی برازجان",
+    "description": "نیروگاه ۶ مگاواتی جنوب کشور با تابش بسیار بالا و قرارداد ۲۰ ساله خرید برق.",
+    "province": "بوشهر",
+    "city": "برازجان",
+    "capacityMw": 6,
+    "investmentRequired": 260000000000,
+    "amountRaised": 143000000000,
+    "minInvest": 10000000,
+    "maxInvest": 2500000000,
+    "durationMonths": 36,
+    "contractReturnPct": 32,
+    "expectedReturnPct": 35,
+    "investorsCount": 870,
+    "lifecycleStatus": "funding",
+    "daysAgo": 5,
+    "coverImageUrl": "https://images.unsplash.com/photo-1624397640148-949b1732bb0a?auto=format&fit=crop&w=1200&q=70",
+    "equipment": [
+      "پنل مقاوم در برابر رطوبت",
+      "اینورتر رشته‌ای"
+    ],
+    "permits": [
+      "مجوز ساتبا",
+      "سند زمین"
+    ],
+    "exitAllowed": true,
+    "exitMinMonths": 6,
+    "exitPenaltyPct": 4,
+    "exitNote": "پس از ۶ ماه با کسر ۴٪"
+  }
+]
