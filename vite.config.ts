@@ -15,4 +15,9 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Build a standalone Node.js server (.output/server/index.mjs) instead of the
+  // default Cloudflare Worker target, so it can run with `npm start` on PaaS hosts.
+  nitro: {
+    preset: "node-server",
+  },
 });
